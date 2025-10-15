@@ -1,0 +1,1 @@
+# lexyfit_tsushinmachi
